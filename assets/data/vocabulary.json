@@ -1,0 +1,2105 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "animals-01",
+      "word": "con mèo",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "con mèo nhỏ",
+        "con mèo to"
+      ],
+      "threeWordPhrases": [
+        "đây là con mèo",
+        "con mèo của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy con mèo.",
+        "Con hãy nói con mèo."
+      ],
+      "parentPrompt": "Hãy chỉ vào con mèo và trò chuyện cùng bé.",
+      "topicId": "animals",
+      "contentVersion": 1
+    },
+    {
+      "id": "animals-02",
+      "word": "con chó",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "con chó nhỏ",
+        "con chó to"
+      ],
+      "threeWordPhrases": [
+        "đây là con chó",
+        "con chó của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy con chó.",
+        "Con hãy nói con chó."
+      ],
+      "parentPrompt": "Hãy chỉ vào con chó và trò chuyện cùng bé.",
+      "topicId": "animals",
+      "contentVersion": 1
+    },
+    {
+      "id": "animals-03",
+      "word": "con gà",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "con gà nhỏ",
+        "con gà to"
+      ],
+      "threeWordPhrases": [
+        "đây là con gà",
+        "con gà của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy con gà.",
+        "Con hãy nói con gà."
+      ],
+      "parentPrompt": "Hãy chỉ vào con gà và trò chuyện cùng bé.",
+      "topicId": "animals",
+      "contentVersion": 1
+    },
+    {
+      "id": "animals-04",
+      "word": "con vịt",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "con vịt nhỏ",
+        "con vịt to"
+      ],
+      "threeWordPhrases": [
+        "đây là con vịt",
+        "con vịt của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy con vịt.",
+        "Con hãy nói con vịt."
+      ],
+      "parentPrompt": "Hãy chỉ vào con vịt và trò chuyện cùng bé.",
+      "topicId": "animals",
+      "contentVersion": 1
+    },
+    {
+      "id": "animals-05",
+      "word": "con bò",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "con bò nhỏ",
+        "con bò to"
+      ],
+      "threeWordPhrases": [
+        "đây là con bò",
+        "con bò của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy con bò.",
+        "Con hãy nói con bò."
+      ],
+      "parentPrompt": "Hãy chỉ vào con bò và trò chuyện cùng bé.",
+      "topicId": "animals",
+      "contentVersion": 1
+    },
+    {
+      "id": "animals-06",
+      "word": "con heo",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "con heo nhỏ",
+        "con heo to"
+      ],
+      "threeWordPhrases": [
+        "đây là con heo",
+        "con heo của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy con heo.",
+        "Con hãy nói con heo."
+      ],
+      "parentPrompt": "Hãy chỉ vào con heo và trò chuyện cùng bé.",
+      "topicId": "animals",
+      "contentVersion": 1
+    },
+    {
+      "id": "animals-07",
+      "word": "con ngựa",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "con ngựa nhỏ",
+        "con ngựa to"
+      ],
+      "threeWordPhrases": [
+        "đây là con ngựa",
+        "con ngựa của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy con ngựa.",
+        "Con hãy nói con ngựa."
+      ],
+      "parentPrompt": "Hãy chỉ vào con ngựa và trò chuyện cùng bé.",
+      "topicId": "animals",
+      "contentVersion": 1
+    },
+    {
+      "id": "animals-08",
+      "word": "con dê",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "con dê nhỏ",
+        "con dê to"
+      ],
+      "threeWordPhrases": [
+        "đây là con dê",
+        "con dê của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy con dê.",
+        "Con hãy nói con dê."
+      ],
+      "parentPrompt": "Hãy chỉ vào con dê và trò chuyện cùng bé.",
+      "topicId": "animals",
+      "contentVersion": 1
+    },
+    {
+      "id": "animals-09",
+      "word": "con thỏ",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "con thỏ nhỏ",
+        "con thỏ to"
+      ],
+      "threeWordPhrases": [
+        "đây là con thỏ",
+        "con thỏ của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy con thỏ.",
+        "Con hãy nói con thỏ."
+      ],
+      "parentPrompt": "Hãy chỉ vào con thỏ và trò chuyện cùng bé.",
+      "topicId": "animals",
+      "contentVersion": 1
+    },
+    {
+      "id": "animals-10",
+      "word": "con cá",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "con cá nhỏ",
+        "con cá to"
+      ],
+      "threeWordPhrases": [
+        "đây là con cá",
+        "con cá của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy con cá.",
+        "Con hãy nói con cá."
+      ],
+      "parentPrompt": "Hãy chỉ vào con cá và trò chuyện cùng bé.",
+      "topicId": "animals",
+      "contentVersion": 1
+    },
+    {
+      "id": "animals-11",
+      "word": "con chim",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "con chim nhỏ",
+        "con chim to"
+      ],
+      "threeWordPhrases": [
+        "đây là con chim",
+        "con chim của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy con chim.",
+        "Con hãy nói con chim."
+      ],
+      "parentPrompt": "Hãy chỉ vào con chim và trò chuyện cùng bé.",
+      "topicId": "animals",
+      "contentVersion": 1
+    },
+    {
+      "id": "animals-12",
+      "word": "con voi",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "con voi nhỏ",
+        "con voi to"
+      ],
+      "threeWordPhrases": [
+        "đây là con voi",
+        "con voi của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy con voi.",
+        "Con hãy nói con voi."
+      ],
+      "parentPrompt": "Hãy chỉ vào con voi và trò chuyện cùng bé.",
+      "topicId": "animals",
+      "contentVersion": 1
+    },
+    {
+      "id": "animals-13",
+      "word": "con khỉ",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "con khỉ nhỏ",
+        "con khỉ to"
+      ],
+      "threeWordPhrases": [
+        "đây là con khỉ",
+        "con khỉ của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy con khỉ.",
+        "Con hãy nói con khỉ."
+      ],
+      "parentPrompt": "Hãy chỉ vào con khỉ và trò chuyện cùng bé.",
+      "topicId": "animals",
+      "contentVersion": 1
+    },
+    {
+      "id": "animals-14",
+      "word": "con hổ",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "con hổ nhỏ",
+        "con hổ to"
+      ],
+      "threeWordPhrases": [
+        "đây là con hổ",
+        "con hổ của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy con hổ.",
+        "Con hãy nói con hổ."
+      ],
+      "parentPrompt": "Hãy chỉ vào con hổ và trò chuyện cùng bé.",
+      "topicId": "animals",
+      "contentVersion": 1
+    },
+    {
+      "id": "animals-15",
+      "word": "con sư tử",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "con sư tử nhỏ",
+        "con sư tử to"
+      ],
+      "threeWordPhrases": [
+        "đây là con sư tử",
+        "con sư tử của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy con sư tử.",
+        "Con hãy nói con sư tử."
+      ],
+      "parentPrompt": "Hãy chỉ vào con sư tử và trò chuyện cùng bé.",
+      "topicId": "animals",
+      "contentVersion": 1
+    },
+    {
+      "id": "animals-16",
+      "word": "con gấu",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "con gấu nhỏ",
+        "con gấu to"
+      ],
+      "threeWordPhrases": [
+        "đây là con gấu",
+        "con gấu của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy con gấu.",
+        "Con hãy nói con gấu."
+      ],
+      "parentPrompt": "Hãy chỉ vào con gấu và trò chuyện cùng bé.",
+      "topicId": "animals",
+      "contentVersion": 1
+    },
+    {
+      "id": "animals-17",
+      "word": "con cừu",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "con cừu nhỏ",
+        "con cừu to"
+      ],
+      "threeWordPhrases": [
+        "đây là con cừu",
+        "con cừu của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy con cừu.",
+        "Con hãy nói con cừu."
+      ],
+      "parentPrompt": "Hãy chỉ vào con cừu và trò chuyện cùng bé.",
+      "topicId": "animals",
+      "contentVersion": 1
+    },
+    {
+      "id": "animals-18",
+      "word": "con ngựa vằn",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "con ngựa vằn nhỏ",
+        "con ngựa vằn to"
+      ],
+      "threeWordPhrases": [
+        "đây là con ngựa vằn",
+        "con ngựa vằn của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy con ngựa vằn.",
+        "Con hãy nói con ngựa vằn."
+      ],
+      "parentPrompt": "Hãy chỉ vào con ngựa vằn và trò chuyện cùng bé.",
+      "topicId": "animals",
+      "contentVersion": 1
+    },
+    {
+      "id": "animals-19",
+      "word": "con tê giác",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "con tê giác nhỏ",
+        "con tê giác to"
+      ],
+      "threeWordPhrases": [
+        "đây là con tê giác",
+        "con tê giác của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy con tê giác.",
+        "Con hãy nói con tê giác."
+      ],
+      "parentPrompt": "Hãy chỉ vào con tê giác và trò chuyện cùng bé.",
+      "topicId": "animals",
+      "contentVersion": 1
+    },
+    {
+      "id": "animals-20",
+      "word": "con hà mã",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "con hà mã nhỏ",
+        "con hà mã to"
+      ],
+      "threeWordPhrases": [
+        "đây là con hà mã",
+        "con hà mã của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy con hà mã.",
+        "Con hãy nói con hà mã."
+      ],
+      "parentPrompt": "Hãy chỉ vào con hà mã và trò chuyện cùng bé.",
+      "topicId": "animals",
+      "contentVersion": 1
+    },
+    {
+      "id": "animals-21",
+      "word": "con cú",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "con cú nhỏ",
+        "con cú to"
+      ],
+      "threeWordPhrases": [
+        "đây là con cú",
+        "con cú của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy con cú.",
+        "Con hãy nói con cú."
+      ],
+      "parentPrompt": "Hãy chỉ vào con cú và trò chuyện cùng bé.",
+      "topicId": "animals",
+      "contentVersion": 1
+    },
+    {
+      "id": "animals-22",
+      "word": "con ong",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "con ong nhỏ",
+        "con ong to"
+      ],
+      "threeWordPhrases": [
+        "đây là con ong",
+        "con ong của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy con ong.",
+        "Con hãy nói con ong."
+      ],
+      "parentPrompt": "Hãy chỉ vào con ong và trò chuyện cùng bé.",
+      "topicId": "animals",
+      "contentVersion": 1
+    },
+    {
+      "id": "animals-23",
+      "word": "con bướm",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "con bướm nhỏ",
+        "con bướm to"
+      ],
+      "threeWordPhrases": [
+        "đây là con bướm",
+        "con bướm của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy con bướm.",
+        "Con hãy nói con bướm."
+      ],
+      "parentPrompt": "Hãy chỉ vào con bướm và trò chuyện cùng bé.",
+      "topicId": "animals",
+      "contentVersion": 1
+    },
+    {
+      "id": "animals-24",
+      "word": "con rùa",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "con rùa nhỏ",
+        "con rùa to"
+      ],
+      "threeWordPhrases": [
+        "đây là con rùa",
+        "con rùa của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy con rùa.",
+        "Con hãy nói con rùa."
+      ],
+      "parentPrompt": "Hãy chỉ vào con rùa và trò chuyện cùng bé.",
+      "topicId": "animals",
+      "contentVersion": 1
+    },
+    {
+      "id": "animals-25",
+      "word": "con ếch",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "con ếch nhỏ",
+        "con ếch to"
+      ],
+      "threeWordPhrases": [
+        "đây là con ếch",
+        "con ếch của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy con ếch.",
+        "Con hãy nói con ếch."
+      ],
+      "parentPrompt": "Hãy chỉ vào con ếch và trò chuyện cùng bé.",
+      "topicId": "animals",
+      "contentVersion": 1
+    },
+    {
+      "id": "food-01",
+      "word": "bánh mì",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "bánh mì nhỏ",
+        "bánh mì to"
+      ],
+      "threeWordPhrases": [
+        "đây là bánh mì",
+        "bánh mì của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy bánh mì.",
+        "Con hãy nói bánh mì."
+      ],
+      "parentPrompt": "Hãy chỉ vào bánh mì và trò chuyện cùng bé.",
+      "topicId": "food",
+      "contentVersion": 1
+    },
+    {
+      "id": "food-02",
+      "word": "cơm",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "cơm nhỏ",
+        "cơm to"
+      ],
+      "threeWordPhrases": [
+        "đây là cơm",
+        "cơm của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy cơm.",
+        "Con hãy nói cơm."
+      ],
+      "parentPrompt": "Hãy chỉ vào cơm và trò chuyện cùng bé.",
+      "topicId": "food",
+      "contentVersion": 1
+    },
+    {
+      "id": "food-03",
+      "word": "phở",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "phở nhỏ",
+        "phở to"
+      ],
+      "threeWordPhrases": [
+        "đây là phở",
+        "phở của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy phở.",
+        "Con hãy nói phở."
+      ],
+      "parentPrompt": "Hãy chỉ vào phở và trò chuyện cùng bé.",
+      "topicId": "food",
+      "contentVersion": 1
+    },
+    {
+      "id": "food-04",
+      "word": "cháo",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "cháo nhỏ",
+        "cháo to"
+      ],
+      "threeWordPhrases": [
+        "đây là cháo",
+        "cháo của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy cháo.",
+        "Con hãy nói cháo."
+      ],
+      "parentPrompt": "Hãy chỉ vào cháo và trò chuyện cùng bé.",
+      "topicId": "food",
+      "contentVersion": 1
+    },
+    {
+      "id": "food-05",
+      "word": "bánh bao",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "bánh bao nhỏ",
+        "bánh bao to"
+      ],
+      "threeWordPhrases": [
+        "đây là bánh bao",
+        "bánh bao của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy bánh bao.",
+        "Con hãy nói bánh bao."
+      ],
+      "parentPrompt": "Hãy chỉ vào bánh bao và trò chuyện cùng bé.",
+      "topicId": "food",
+      "contentVersion": 1
+    },
+    {
+      "id": "food-06",
+      "word": "trứng",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "trứng nhỏ",
+        "trứng to"
+      ],
+      "threeWordPhrases": [
+        "đây là trứng",
+        "trứng của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy trứng.",
+        "Con hãy nói trứng."
+      ],
+      "parentPrompt": "Hãy chỉ vào trứng và trò chuyện cùng bé.",
+      "topicId": "food",
+      "contentVersion": 1
+    },
+    {
+      "id": "food-07",
+      "word": "sữa",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "sữa nhỏ",
+        "sữa to"
+      ],
+      "threeWordPhrases": [
+        "đây là sữa",
+        "sữa của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy sữa.",
+        "Con hãy nói sữa."
+      ],
+      "parentPrompt": "Hãy chỉ vào sữa và trò chuyện cùng bé.",
+      "topicId": "food",
+      "contentVersion": 1
+    },
+    {
+      "id": "food-08",
+      "word": "nước",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "nước nhỏ",
+        "nước to"
+      ],
+      "threeWordPhrases": [
+        "đây là nước",
+        "nước của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy nước.",
+        "Con hãy nói nước."
+      ],
+      "parentPrompt": "Hãy chỉ vào nước và trò chuyện cùng bé.",
+      "topicId": "food",
+      "contentVersion": 1
+    },
+    {
+      "id": "food-09",
+      "word": "trà",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "trà nhỏ",
+        "trà to"
+      ],
+      "threeWordPhrases": [
+        "đây là trà",
+        "trà của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy trà.",
+        "Con hãy nói trà."
+      ],
+      "parentPrompt": "Hãy chỉ vào trà và trò chuyện cùng bé.",
+      "topicId": "food",
+      "contentVersion": 1
+    },
+    {
+      "id": "food-10",
+      "word": "nước cam",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "nước cam nhỏ",
+        "nước cam to"
+      ],
+      "threeWordPhrases": [
+        "đây là nước cam",
+        "nước cam của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy nước cam.",
+        "Con hãy nói nước cam."
+      ],
+      "parentPrompt": "Hãy chỉ vào nước cam và trò chuyện cùng bé.",
+      "topicId": "food",
+      "contentVersion": 1
+    },
+    {
+      "id": "food-11",
+      "word": "bắp",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "bắp nhỏ",
+        "bắp to"
+      ],
+      "threeWordPhrases": [
+        "đây là bắp",
+        "bắp của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy bắp.",
+        "Con hãy nói bắp."
+      ],
+      "parentPrompt": "Hãy chỉ vào bắp và trò chuyện cùng bé.",
+      "topicId": "food",
+      "contentVersion": 1
+    },
+    {
+      "id": "food-12",
+      "word": "táo",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "táo nhỏ",
+        "táo to"
+      ],
+      "threeWordPhrases": [
+        "đây là táo",
+        "táo của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy táo.",
+        "Con hãy nói táo."
+      ],
+      "parentPrompt": "Hãy chỉ vào táo và trò chuyện cùng bé.",
+      "topicId": "food",
+      "contentVersion": 1
+    },
+    {
+      "id": "food-13",
+      "word": "chuối",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "chuối nhỏ",
+        "chuối to"
+      ],
+      "threeWordPhrases": [
+        "đây là chuối",
+        "chuối của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy chuối.",
+        "Con hãy nói chuối."
+      ],
+      "parentPrompt": "Hãy chỉ vào chuối và trò chuyện cùng bé.",
+      "topicId": "food",
+      "contentVersion": 1
+    },
+    {
+      "id": "food-14",
+      "word": "cam",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "cam nhỏ",
+        "cam to"
+      ],
+      "threeWordPhrases": [
+        "đây là cam",
+        "cam của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy cam.",
+        "Con hãy nói cam."
+      ],
+      "parentPrompt": "Hãy chỉ vào cam và trò chuyện cùng bé.",
+      "topicId": "food",
+      "contentVersion": 1
+    },
+    {
+      "id": "food-15",
+      "word": "xoài",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "xoài nhỏ",
+        "xoài to"
+      ],
+      "threeWordPhrases": [
+        "đây là xoài",
+        "xoài của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy xoài.",
+        "Con hãy nói xoài."
+      ],
+      "parentPrompt": "Hãy chỉ vào xoài và trò chuyện cùng bé.",
+      "topicId": "food",
+      "contentVersion": 1
+    },
+    {
+      "id": "food-16",
+      "word": "dưa hấu",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "dưa hấu nhỏ",
+        "dưa hấu to"
+      ],
+      "threeWordPhrases": [
+        "đây là dưa hấu",
+        "dưa hấu của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy dưa hấu.",
+        "Con hãy nói dưa hấu."
+      ],
+      "parentPrompt": "Hãy chỉ vào dưa hấu và trò chuyện cùng bé.",
+      "topicId": "food",
+      "contentVersion": 1
+    },
+    {
+      "id": "food-17",
+      "word": "dâu",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "dâu nhỏ",
+        "dâu to"
+      ],
+      "threeWordPhrases": [
+        "đây là dâu",
+        "dâu của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy dâu.",
+        "Con hãy nói dâu."
+      ],
+      "parentPrompt": "Hãy chỉ vào dâu và trò chuyện cùng bé.",
+      "topicId": "food",
+      "contentVersion": 1
+    },
+    {
+      "id": "food-18",
+      "word": "cà rốt",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "cà rốt nhỏ",
+        "cà rốt to"
+      ],
+      "threeWordPhrases": [
+        "đây là cà rốt",
+        "cà rốt của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy cà rốt.",
+        "Con hãy nói cà rốt."
+      ],
+      "parentPrompt": "Hãy chỉ vào cà rốt và trò chuyện cùng bé.",
+      "topicId": "food",
+      "contentVersion": 1
+    },
+    {
+      "id": "food-19",
+      "word": "rau",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "rau nhỏ",
+        "rau to"
+      ],
+      "threeWordPhrases": [
+        "đây là rau",
+        "rau của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy rau.",
+        "Con hãy nói rau."
+      ],
+      "parentPrompt": "Hãy chỉ vào rau và trò chuyện cùng bé.",
+      "topicId": "food",
+      "contentVersion": 1
+    },
+    {
+      "id": "food-20",
+      "word": "khoai tây",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "khoai tây nhỏ",
+        "khoai tây to"
+      ],
+      "threeWordPhrases": [
+        "đây là khoai tây",
+        "khoai tây của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy khoai tây.",
+        "Con hãy nói khoai tây."
+      ],
+      "parentPrompt": "Hãy chỉ vào khoai tây và trò chuyện cùng bé.",
+      "topicId": "food",
+      "contentVersion": 1
+    },
+    {
+      "id": "food-21",
+      "word": "súp",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "súp nhỏ",
+        "súp to"
+      ],
+      "threeWordPhrases": [
+        "đây là súp",
+        "súp của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy súp.",
+        "Con hãy nói súp."
+      ],
+      "parentPrompt": "Hãy chỉ vào súp và trò chuyện cùng bé.",
+      "topicId": "food",
+      "contentVersion": 1
+    },
+    {
+      "id": "food-22",
+      "word": "bánh quy",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "bánh quy nhỏ",
+        "bánh quy to"
+      ],
+      "threeWordPhrases": [
+        "đây là bánh quy",
+        "bánh quy của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy bánh quy.",
+        "Con hãy nói bánh quy."
+      ],
+      "parentPrompt": "Hãy chỉ vào bánh quy và trò chuyện cùng bé.",
+      "topicId": "food",
+      "contentVersion": 1
+    },
+    {
+      "id": "food-23",
+      "word": "phô mai",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "phô mai nhỏ",
+        "phô mai to"
+      ],
+      "threeWordPhrases": [
+        "đây là phô mai",
+        "phô mai của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy phô mai.",
+        "Con hãy nói phô mai."
+      ],
+      "parentPrompt": "Hãy chỉ vào phô mai và trò chuyện cùng bé.",
+      "topicId": "food",
+      "contentVersion": 1
+    },
+    {
+      "id": "food-24",
+      "word": "mì",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "mì nhỏ",
+        "mì to"
+      ],
+      "threeWordPhrases": [
+        "đây là mì",
+        "mì của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy mì.",
+        "Con hãy nói mì."
+      ],
+      "parentPrompt": "Hãy chỉ vào mì và trò chuyện cùng bé.",
+      "topicId": "food",
+      "contentVersion": 1
+    },
+    {
+      "id": "food-25",
+      "word": "bánh ngọt",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "bánh ngọt nhỏ",
+        "bánh ngọt to"
+      ],
+      "threeWordPhrases": [
+        "đây là bánh ngọt",
+        "bánh ngọt của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy bánh ngọt.",
+        "Con hãy nói bánh ngọt."
+      ],
+      "parentPrompt": "Hãy chỉ vào bánh ngọt và trò chuyện cùng bé.",
+      "topicId": "food",
+      "contentVersion": 1
+    },
+    {
+      "id": "shapes-01",
+      "word": "màu đỏ",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "màu đỏ nhỏ",
+        "màu đỏ to"
+      ],
+      "threeWordPhrases": [
+        "đây là màu đỏ",
+        "màu đỏ của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy màu đỏ.",
+        "Con hãy nói màu đỏ."
+      ],
+      "parentPrompt": "Hãy chỉ vào màu đỏ và trò chuyện cùng bé.",
+      "topicId": "shapes",
+      "contentVersion": 1
+    },
+    {
+      "id": "shapes-02",
+      "word": "màu xanh",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "màu xanh nhỏ",
+        "màu xanh to"
+      ],
+      "threeWordPhrases": [
+        "đây là màu xanh",
+        "màu xanh của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy màu xanh.",
+        "Con hãy nói màu xanh."
+      ],
+      "parentPrompt": "Hãy chỉ vào màu xanh và trò chuyện cùng bé.",
+      "topicId": "shapes",
+      "contentVersion": 1
+    },
+    {
+      "id": "shapes-03",
+      "word": "màu vàng",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "màu vàng nhỏ",
+        "màu vàng to"
+      ],
+      "threeWordPhrases": [
+        "đây là màu vàng",
+        "màu vàng của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy màu vàng.",
+        "Con hãy nói màu vàng."
+      ],
+      "parentPrompt": "Hãy chỉ vào màu vàng và trò chuyện cùng bé.",
+      "topicId": "shapes",
+      "contentVersion": 1
+    },
+    {
+      "id": "shapes-04",
+      "word": "màu cam",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "màu cam nhỏ",
+        "màu cam to"
+      ],
+      "threeWordPhrases": [
+        "đây là màu cam",
+        "màu cam của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy màu cam.",
+        "Con hãy nói màu cam."
+      ],
+      "parentPrompt": "Hãy chỉ vào màu cam và trò chuyện cùng bé.",
+      "topicId": "shapes",
+      "contentVersion": 1
+    },
+    {
+      "id": "shapes-05",
+      "word": "màu tím",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "màu tím nhỏ",
+        "màu tím to"
+      ],
+      "threeWordPhrases": [
+        "đây là màu tím",
+        "màu tím của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy màu tím.",
+        "Con hãy nói màu tím."
+      ],
+      "parentPrompt": "Hãy chỉ vào màu tím và trò chuyện cùng bé.",
+      "topicId": "shapes",
+      "contentVersion": 1
+    },
+    {
+      "id": "shapes-06",
+      "word": "màu trắng",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "màu trắng nhỏ",
+        "màu trắng to"
+      ],
+      "threeWordPhrases": [
+        "đây là màu trắng",
+        "màu trắng của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy màu trắng.",
+        "Con hãy nói màu trắng."
+      ],
+      "parentPrompt": "Hãy chỉ vào màu trắng và trò chuyện cùng bé.",
+      "topicId": "shapes",
+      "contentVersion": 1
+    },
+    {
+      "id": "shapes-07",
+      "word": "màu đen",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "màu đen nhỏ",
+        "màu đen to"
+      ],
+      "threeWordPhrases": [
+        "đây là màu đen",
+        "màu đen của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy màu đen.",
+        "Con hãy nói màu đen."
+      ],
+      "parentPrompt": "Hãy chỉ vào màu đen và trò chuyện cùng bé.",
+      "topicId": "shapes",
+      "contentVersion": 1
+    },
+    {
+      "id": "shapes-08",
+      "word": "màu hồng",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "màu hồng nhỏ",
+        "màu hồng to"
+      ],
+      "threeWordPhrases": [
+        "đây là màu hồng",
+        "màu hồng của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy màu hồng.",
+        "Con hãy nói màu hồng."
+      ],
+      "parentPrompt": "Hãy chỉ vào màu hồng và trò chuyện cùng bé.",
+      "topicId": "shapes",
+      "contentVersion": 1
+    },
+    {
+      "id": "shapes-09",
+      "word": "màu nâu",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "màu nâu nhỏ",
+        "màu nâu to"
+      ],
+      "threeWordPhrases": [
+        "đây là màu nâu",
+        "màu nâu của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy màu nâu.",
+        "Con hãy nói màu nâu."
+      ],
+      "parentPrompt": "Hãy chỉ vào màu nâu và trò chuyện cùng bé.",
+      "topicId": "shapes",
+      "contentVersion": 1
+    },
+    {
+      "id": "shapes-10",
+      "word": "hình tròn",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "hình tròn nhỏ",
+        "hình tròn to"
+      ],
+      "threeWordPhrases": [
+        "đây là hình tròn",
+        "hình tròn của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy hình tròn.",
+        "Con hãy nói hình tròn."
+      ],
+      "parentPrompt": "Hãy chỉ vào hình tròn và trò chuyện cùng bé.",
+      "topicId": "shapes",
+      "contentVersion": 1
+    },
+    {
+      "id": "shapes-11",
+      "word": "hình vuông",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "hình vuông nhỏ",
+        "hình vuông to"
+      ],
+      "threeWordPhrases": [
+        "đây là hình vuông",
+        "hình vuông của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy hình vuông.",
+        "Con hãy nói hình vuông."
+      ],
+      "parentPrompt": "Hãy chỉ vào hình vuông và trò chuyện cùng bé.",
+      "topicId": "shapes",
+      "contentVersion": 1
+    },
+    {
+      "id": "shapes-12",
+      "word": "hình tam giác",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "hình tam giác nhỏ",
+        "hình tam giác to"
+      ],
+      "threeWordPhrases": [
+        "đây là hình tam giác",
+        "hình tam giác của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy hình tam giác.",
+        "Con hãy nói hình tam giác."
+      ],
+      "parentPrompt": "Hãy chỉ vào hình tam giác và trò chuyện cùng bé.",
+      "topicId": "shapes",
+      "contentVersion": 1
+    },
+    {
+      "id": "shapes-13",
+      "word": "hình chữ nhật",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "hình chữ nhật nhỏ",
+        "hình chữ nhật to"
+      ],
+      "threeWordPhrases": [
+        "đây là hình chữ nhật",
+        "hình chữ nhật của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy hình chữ nhật.",
+        "Con hãy nói hình chữ nhật."
+      ],
+      "parentPrompt": "Hãy chỉ vào hình chữ nhật và trò chuyện cùng bé.",
+      "topicId": "shapes",
+      "contentVersion": 1
+    },
+    {
+      "id": "shapes-14",
+      "word": "hình sao",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "hình sao nhỏ",
+        "hình sao to"
+      ],
+      "threeWordPhrases": [
+        "đây là hình sao",
+        "hình sao của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy hình sao.",
+        "Con hãy nói hình sao."
+      ],
+      "parentPrompt": "Hãy chỉ vào hình sao và trò chuyện cùng bé.",
+      "topicId": "shapes",
+      "contentVersion": 1
+    },
+    {
+      "id": "shapes-15",
+      "word": "hình trái tim",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "hình trái tim nhỏ",
+        "hình trái tim to"
+      ],
+      "threeWordPhrases": [
+        "đây là hình trái tim",
+        "hình trái tim của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy hình trái tim.",
+        "Con hãy nói hình trái tim."
+      ],
+      "parentPrompt": "Hãy chỉ vào hình trái tim và trò chuyện cùng bé.",
+      "topicId": "shapes",
+      "contentVersion": 1
+    },
+    {
+      "id": "shapes-16",
+      "word": "hình oval",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "hình oval nhỏ",
+        "hình oval to"
+      ],
+      "threeWordPhrases": [
+        "đây là hình oval",
+        "hình oval của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy hình oval.",
+        "Con hãy nói hình oval."
+      ],
+      "parentPrompt": "Hãy chỉ vào hình oval và trò chuyện cùng bé.",
+      "topicId": "shapes",
+      "contentVersion": 1
+    },
+    {
+      "id": "shapes-17",
+      "word": "hình kim cương",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "hình kim cương nhỏ",
+        "hình kim cương to"
+      ],
+      "threeWordPhrases": [
+        "đây là hình kim cương",
+        "hình kim cương của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy hình kim cương.",
+        "Con hãy nói hình kim cương."
+      ],
+      "parentPrompt": "Hãy chỉ vào hình kim cương và trò chuyện cùng bé.",
+      "topicId": "shapes",
+      "contentVersion": 1
+    },
+    {
+      "id": "shapes-18",
+      "word": "hình lục giác",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "hình lục giác nhỏ",
+        "hình lục giác to"
+      ],
+      "threeWordPhrases": [
+        "đây là hình lục giác",
+        "hình lục giác của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy hình lục giác.",
+        "Con hãy nói hình lục giác."
+      ],
+      "parentPrompt": "Hãy chỉ vào hình lục giác và trò chuyện cùng bé.",
+      "topicId": "shapes",
+      "contentVersion": 1
+    },
+    {
+      "id": "shapes-19",
+      "word": "nhỏ",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "nhỏ nhỏ",
+        "nhỏ to"
+      ],
+      "threeWordPhrases": [
+        "đây là nhỏ",
+        "nhỏ của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy nhỏ.",
+        "Con hãy nói nhỏ."
+      ],
+      "parentPrompt": "Hãy chỉ vào nhỏ và trò chuyện cùng bé.",
+      "topicId": "shapes",
+      "contentVersion": 1
+    },
+    {
+      "id": "shapes-20",
+      "word": "to",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "to nhỏ",
+        "to to"
+      ],
+      "threeWordPhrases": [
+        "đây là to",
+        "to của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy to.",
+        "Con hãy nói to."
+      ],
+      "parentPrompt": "Hãy chỉ vào to và trò chuyện cùng bé.",
+      "topicId": "shapes",
+      "contentVersion": 1
+    },
+    {
+      "id": "shapes-21",
+      "word": "cao",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "cao nhỏ",
+        "cao to"
+      ],
+      "threeWordPhrases": [
+        "đây là cao",
+        "cao của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy cao.",
+        "Con hãy nói cao."
+      ],
+      "parentPrompt": "Hãy chỉ vào cao và trò chuyện cùng bé.",
+      "topicId": "shapes",
+      "contentVersion": 1
+    },
+    {
+      "id": "shapes-22",
+      "word": "thấp",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "thấp nhỏ",
+        "thấp to"
+      ],
+      "threeWordPhrases": [
+        "đây là thấp",
+        "thấp của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy thấp.",
+        "Con hãy nói thấp."
+      ],
+      "parentPrompt": "Hãy chỉ vào thấp và trò chuyện cùng bé.",
+      "topicId": "shapes",
+      "contentVersion": 1
+    },
+    {
+      "id": "shapes-23",
+      "word": "dài",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "dài nhỏ",
+        "dài to"
+      ],
+      "threeWordPhrases": [
+        "đây là dài",
+        "dài của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy dài.",
+        "Con hãy nói dài."
+      ],
+      "parentPrompt": "Hãy chỉ vào dài và trò chuyện cùng bé.",
+      "topicId": "shapes",
+      "contentVersion": 1
+    },
+    {
+      "id": "shapes-24",
+      "word": "ngắn",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "ngắn nhỏ",
+        "ngắn to"
+      ],
+      "threeWordPhrases": [
+        "đây là ngắn",
+        "ngắn của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy ngắn.",
+        "Con hãy nói ngắn."
+      ],
+      "parentPrompt": "Hãy chỉ vào ngắn và trò chuyện cùng bé.",
+      "topicId": "shapes",
+      "contentVersion": 1
+    },
+    {
+      "id": "shapes-25",
+      "word": "bằng nhau",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "bằng nhau nhỏ",
+        "bằng nhau to"
+      ],
+      "threeWordPhrases": [
+        "đây là bằng nhau",
+        "bằng nhau của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy bằng nhau.",
+        "Con hãy nói bằng nhau."
+      ],
+      "parentPrompt": "Hãy chỉ vào bằng nhau và trò chuyện cùng bé.",
+      "topicId": "shapes",
+      "contentVersion": 1
+    },
+    {
+      "id": "family-01",
+      "word": "bố",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "bố nhỏ",
+        "bố to"
+      ],
+      "threeWordPhrases": [
+        "đây là bố",
+        "bố của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy bố.",
+        "Con hãy nói bố."
+      ],
+      "parentPrompt": "Hãy chỉ vào bố và trò chuyện cùng bé.",
+      "topicId": "family",
+      "contentVersion": 1
+    },
+    {
+      "id": "family-02",
+      "word": "mẹ",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "mẹ nhỏ",
+        "mẹ to"
+      ],
+      "threeWordPhrases": [
+        "đây là mẹ",
+        "mẹ của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy mẹ.",
+        "Con hãy nói mẹ."
+      ],
+      "parentPrompt": "Hãy chỉ vào mẹ và trò chuyện cùng bé.",
+      "topicId": "family",
+      "contentVersion": 1
+    },
+    {
+      "id": "family-03",
+      "word": "ông",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "ông nhỏ",
+        "ông to"
+      ],
+      "threeWordPhrases": [
+        "đây là ông",
+        "ông của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy ông.",
+        "Con hãy nói ông."
+      ],
+      "parentPrompt": "Hãy chỉ vào ông và trò chuyện cùng bé.",
+      "topicId": "family",
+      "contentVersion": 1
+    },
+    {
+      "id": "family-04",
+      "word": "bà",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "bà nhỏ",
+        "bà to"
+      ],
+      "threeWordPhrases": [
+        "đây là bà",
+        "bà của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy bà.",
+        "Con hãy nói bà."
+      ],
+      "parentPrompt": "Hãy chỉ vào bà và trò chuyện cùng bé.",
+      "topicId": "family",
+      "contentVersion": 1
+    },
+    {
+      "id": "family-05",
+      "word": "anh",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "anh nhỏ",
+        "anh to"
+      ],
+      "threeWordPhrases": [
+        "đây là anh",
+        "anh của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy anh.",
+        "Con hãy nói anh."
+      ],
+      "parentPrompt": "Hãy chỉ vào anh và trò chuyện cùng bé.",
+      "topicId": "family",
+      "contentVersion": 1
+    },
+    {
+      "id": "family-06",
+      "word": "chị",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "chị nhỏ",
+        "chị to"
+      ],
+      "threeWordPhrases": [
+        "đây là chị",
+        "chị của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy chị.",
+        "Con hãy nói chị."
+      ],
+      "parentPrompt": "Hãy chỉ vào chị và trò chuyện cùng bé.",
+      "topicId": "family",
+      "contentVersion": 1
+    },
+    {
+      "id": "family-07",
+      "word": "bé",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "bé nhỏ",
+        "bé to"
+      ],
+      "threeWordPhrases": [
+        "đây là bé",
+        "bé của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy bé.",
+        "Con hãy nói bé."
+      ],
+      "parentPrompt": "Hãy chỉ vào bé và trò chuyện cùng bé.",
+      "topicId": "family",
+      "contentVersion": 1
+    },
+    {
+      "id": "family-08",
+      "word": "nhà",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "nhà nhỏ",
+        "nhà to"
+      ],
+      "threeWordPhrases": [
+        "đây là nhà",
+        "nhà của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy nhà.",
+        "Con hãy nói nhà."
+      ],
+      "parentPrompt": "Hãy chỉ vào nhà và trò chuyện cùng bé.",
+      "topicId": "family",
+      "contentVersion": 1
+    },
+    {
+      "id": "family-09",
+      "word": "bàn",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "bàn nhỏ",
+        "bàn to"
+      ],
+      "threeWordPhrases": [
+        "đây là bàn",
+        "bàn của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy bàn.",
+        "Con hãy nói bàn."
+      ],
+      "parentPrompt": "Hãy chỉ vào bàn và trò chuyện cùng bé.",
+      "topicId": "family",
+      "contentVersion": 1
+    },
+    {
+      "id": "family-10",
+      "word": "ghế",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "ghế nhỏ",
+        "ghế to"
+      ],
+      "threeWordPhrases": [
+        "đây là ghế",
+        "ghế của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy ghế.",
+        "Con hãy nói ghế."
+      ],
+      "parentPrompt": "Hãy chỉ vào ghế và trò chuyện cùng bé.",
+      "topicId": "family",
+      "contentVersion": 1
+    },
+    {
+      "id": "family-11",
+      "word": "giường",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "giường nhỏ",
+        "giường to"
+      ],
+      "threeWordPhrases": [
+        "đây là giường",
+        "giường của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy giường.",
+        "Con hãy nói giường."
+      ],
+      "parentPrompt": "Hãy chỉ vào giường và trò chuyện cùng bé.",
+      "topicId": "family",
+      "contentVersion": 1
+    },
+    {
+      "id": "family-12",
+      "word": "tủ",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "tủ nhỏ",
+        "tủ to"
+      ],
+      "threeWordPhrases": [
+        "đây là tủ",
+        "tủ của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy tủ.",
+        "Con hãy nói tủ."
+      ],
+      "parentPrompt": "Hãy chỉ vào tủ và trò chuyện cùng bé.",
+      "topicId": "family",
+      "contentVersion": 1
+    },
+    {
+      "id": "family-13",
+      "word": "cửa",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "cửa nhỏ",
+        "cửa to"
+      ],
+      "threeWordPhrases": [
+        "đây là cửa",
+        "cửa của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy cửa.",
+        "Con hãy nói cửa."
+      ],
+      "parentPrompt": "Hãy chỉ vào cửa và trò chuyện cùng bé.",
+      "topicId": "family",
+      "contentVersion": 1
+    },
+    {
+      "id": "family-14",
+      "word": "cửa sổ",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "cửa sổ nhỏ",
+        "cửa sổ to"
+      ],
+      "threeWordPhrases": [
+        "đây là cửa sổ",
+        "cửa sổ của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy cửa sổ.",
+        "Con hãy nói cửa sổ."
+      ],
+      "parentPrompt": "Hãy chỉ vào cửa sổ và trò chuyện cùng bé.",
+      "topicId": "family",
+      "contentVersion": 1
+    },
+    {
+      "id": "family-15",
+      "word": "đèn",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "đèn nhỏ",
+        "đèn to"
+      ],
+      "threeWordPhrases": [
+        "đây là đèn",
+        "đèn của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy đèn.",
+        "Con hãy nói đèn."
+      ],
+      "parentPrompt": "Hãy chỉ vào đèn và trò chuyện cùng bé.",
+      "topicId": "family",
+      "contentVersion": 1
+    },
+    {
+      "id": "family-16",
+      "word": "đồng hồ",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "đồng hồ nhỏ",
+        "đồng hồ to"
+      ],
+      "threeWordPhrases": [
+        "đây là đồng hồ",
+        "đồng hồ của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy đồng hồ.",
+        "Con hãy nói đồng hồ."
+      ],
+      "parentPrompt": "Hãy chỉ vào đồng hồ và trò chuyện cùng bé.",
+      "topicId": "family",
+      "contentVersion": 1
+    },
+    {
+      "id": "family-17",
+      "word": "áo",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "áo nhỏ",
+        "áo to"
+      ],
+      "threeWordPhrases": [
+        "đây là áo",
+        "áo của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy áo.",
+        "Con hãy nói áo."
+      ],
+      "parentPrompt": "Hãy chỉ vào áo và trò chuyện cùng bé.",
+      "topicId": "family",
+      "contentVersion": 1
+    },
+    {
+      "id": "family-18",
+      "word": "quần",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "quần nhỏ",
+        "quần to"
+      ],
+      "threeWordPhrases": [
+        "đây là quần",
+        "quần của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy quần.",
+        "Con hãy nói quần."
+      ],
+      "parentPrompt": "Hãy chỉ vào quần và trò chuyện cùng bé.",
+      "topicId": "family",
+      "contentVersion": 1
+    },
+    {
+      "id": "family-19",
+      "word": "giày",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "giày nhỏ",
+        "giày to"
+      ],
+      "threeWordPhrases": [
+        "đây là giày",
+        "giày của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy giày.",
+        "Con hãy nói giày."
+      ],
+      "parentPrompt": "Hãy chỉ vào giày và trò chuyện cùng bé.",
+      "topicId": "family",
+      "contentVersion": 1
+    },
+    {
+      "id": "family-20",
+      "word": "nón",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "nón nhỏ",
+        "nón to"
+      ],
+      "threeWordPhrases": [
+        "đây là nón",
+        "nón của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy nón.",
+        "Con hãy nói nón."
+      ],
+      "parentPrompt": "Hãy chỉ vào nón và trò chuyện cùng bé.",
+      "topicId": "family",
+      "contentVersion": 1
+    },
+    {
+      "id": "family-21",
+      "word": "thảm",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "thảm nhỏ",
+        "thảm to"
+      ],
+      "threeWordPhrases": [
+        "đây là thảm",
+        "thảm của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy thảm.",
+        "Con hãy nói thảm."
+      ],
+      "parentPrompt": "Hãy chỉ vào thảm và trò chuyện cùng bé.",
+      "topicId": "family",
+      "contentVersion": 1
+    },
+    {
+      "id": "family-22",
+      "word": "gối",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "gối nhỏ",
+        "gối to"
+      ],
+      "threeWordPhrases": [
+        "đây là gối",
+        "gối của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy gối.",
+        "Con hãy nói gối."
+      ],
+      "parentPrompt": "Hãy chỉ vào gối và trò chuyện cùng bé.",
+      "topicId": "family",
+      "contentVersion": 1
+    },
+    {
+      "id": "family-23",
+      "word": "chăn",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "chăn nhỏ",
+        "chăn to"
+      ],
+      "threeWordPhrases": [
+        "đây là chăn",
+        "chăn của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy chăn.",
+        "Con hãy nói chăn."
+      ],
+      "parentPrompt": "Hãy chỉ vào chăn và trò chuyện cùng bé.",
+      "topicId": "family",
+      "contentVersion": 1
+    },
+    {
+      "id": "family-24",
+      "word": "xe",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "xe nhỏ",
+        "xe to"
+      ],
+      "threeWordPhrases": [
+        "đây là xe",
+        "xe của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy xe.",
+        "Con hãy nói xe."
+      ],
+      "parentPrompt": "Hãy chỉ vào xe và trò chuyện cùng bé.",
+      "topicId": "family",
+      "contentVersion": 1
+    },
+    {
+      "id": "family-25",
+      "word": "bóng",
+      "imageReference": "assets/placeholder/placeholder.png",
+      "audioReference": "assets/placeholder/placeholder.mp3",
+      "twoWordPhrases": [
+        "bóng nhỏ",
+        "bóng to"
+      ],
+      "threeWordPhrases": [
+        "đây là bóng",
+        "bóng của bé"
+      ],
+      "sentences": [
+        "Con nhìn thấy bóng.",
+        "Con hãy nói bóng."
+      ],
+      "parentPrompt": "Hãy chỉ vào bóng và trò chuyện cùng bé.",
+      "topicId": "family",
+      "contentVersion": 1
+    }
+  ]
+}
