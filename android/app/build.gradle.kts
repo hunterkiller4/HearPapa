@@ -26,6 +26,26 @@ android {
         versionName = flutter.versionName
     }
 
+    signingConfigs {
+        val storeFilePath = System.getenv("HEARPA_RELEASE_STORE_FILE")
+        val storePassword = System.getenv("HEARPA_RELEASE_STORE_PASSWORD")
+        val keyAlias = System.getenv("HEARPA_RELEASE_KEY_ALIAS")
+        val keyPassword = System.getenv("HEARPA_RELEASE_KEY_PASSWORD")
+
+        if (!storeFilePath.isNullOrBlank() &&
+            !storePassword.isNullOrBlank() &&
+            !keyAlias.isNullOrBlank() &&
+            !keyPassword.isNullOrBlank()
+        ) {
+            create("release") {
+                storeFile = file(storeFilePath)
+                this.storePassword = storePassword
+                this.keyAlias = keyAlias
+                this.keyPassword = keyPassword
+            }
+        }
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = true
@@ -34,7 +54,9 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro",
             )
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig =
+                signingConfigs.findByName("release")
+                    ?: signingConfigs.getByName("debug")
         }
     }
 }

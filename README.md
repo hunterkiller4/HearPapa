@@ -57,6 +57,10 @@ flutter build apk --debug
 - `DATA_RETENTION.md` - retention and deletion behavior
 - `DESIGN_SYSTEM.md` - visual and accessibility tokens
 - `PLAY_STORE_RELEASE_CHECKLIST.md` - unverified release-policy checklist
+- `RELEASE_SIGNING.md` - private environment-based release signing
+- `STORE_LISTING_VI.md` - Vietnamese store-listing draft
+- `store-assets/app-icon-512.png` - prepared app icon
+- `store-assets/screenshots/` - emulator store screenshots
 - `android/app/src/main/res/xml/` - Android backup and device-transfer exclusions
 
 The app deliberately has no account, network, microphone, camera, location,

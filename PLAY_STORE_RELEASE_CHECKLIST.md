@@ -36,3 +36,17 @@ the current Play Console policies and exact build declarations at release time.
 The current repository is placeholder-only and has no real-device or Play
 Console policy verification. Do not publish or claim compliance until these
 items are completed.
+
+## Public policy review completed
+
+The repository owner reviewed Google's public Play policy pages for Families,
+Data safety, and general spam/UGC requirements. These reviews establish
+release questions but do not constitute Play Console compliance:
+
+- Google Play Families Policies:
+  https://support.google.com/googleplay/android-developer/answer/9893335
+- Provide information for Google Play's Data safety section:
+  https://support.google.com/googleplay/android-developer/answer/10787469
+
+Before submission, complete the exact Play Console target-audience, child-
+directed, Data safety, IARC, privacy-policy, and content declarations.

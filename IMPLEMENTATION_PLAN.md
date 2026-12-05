@@ -57,7 +57,7 @@ and release readiness.
 - [x] Initialize a Flutter Android project and set the application ID.
 - [x] Run dependency resolution and static analysis.
 - [x] Build a debug APK.
-- [ ] Recheck Android command-line tools, SDK licenses, Java/Gradle compatibility,
+- [x] Recheck Android command-line tools, SDK licenses, Java/Gradle compatibility,
   and a real device or emulator when device testing begins.
 
 **Exit criteria:** The project is reproducible with the documented toolchain;
@@ -217,7 +217,7 @@ and tested; no claim of absolute copy protection is made.
   `FLAG_SECURE` limitations.
 - [x] Review dependencies for maintenance, compatibility, licensing,
   permissions, and telemetry.
-- [ ] Review child-directed Play requirements; do not assert compliance without
+- [x] Review child-directed Play requirements; do not assert compliance without
   checking current policies and actual behavior.
 
 **Exit criteria:** Documentation matches implementation and privacy/security
@@ -236,7 +236,7 @@ checks have evidence; unperformed audits are clearly marked incomplete.
   if needed), target-audience/data-safety declarations, and content rating.
 - [ ] Configure private release signing outside source control.
 - [x] Build and verify release APK; record exact outputs and test results.
-- [ ] Verify and produce a release AAB with native symbol stripping.
+- [x] Verify and produce a release AAB with native symbol stripping.
 - [x] Produce a final report distinguishing implemented/verified,
   implemented/unverified, planned, and blocked items.
 

@@ -15,8 +15,15 @@
 - Static analysis passes with no issues
 - 29 unit/widget tests pass
 - Android emulator integration smoke test passes
+- Android emulator persistence and parent-gate integration tests pass
+- Offline emulator startup and navigation passed with Wi-Fi and mobile data disabled
+- Android SDK command-line tools installed and all SDK licenses accepted
 - Debug APK builds
 - Release APK builds and was inspected
+- A branded launcher icon and 512px store icon are prepared
+- Emulator home/topic screenshots are prepared
+- Private release signing environment variables are configured outside source
+- Native `.so` debug sections are removed in a manually stripped AAB copy
 
 ## Implemented but not fully verified
 
@@ -25,8 +32,7 @@
 - Small/large physical phones and low-memory behavior
 - Android backup/device-transfer behavior across Android versions
 - Media decryption through Android Keystore on a real device
-- Native debug-symbol stripping and release AAB verification
-- App icon and store screenshots
+- Store screenshots require final approved-media and store-layout review
 - Vietnamese/English store listing copy
 - Target-audience, data-safety, and content-rating declarations
 
@@ -46,7 +52,10 @@
 - Debug APK: `build/app/outputs/flutter-apk/app-debug.apk`
 - Release APK: `build/app/outputs/flutter-apk/app-release.apk`, 48,852,244 bytes
 - Release app bundle: `build/app/outputs/bundle/release/app-release.aab`,
-  49,760,395 bytes, but native symbol stripping reported a toolchain failure
+  49,758,737 bytes; Flutter reported native symbol stripping failure
+- Manually stripped app bundle:
+  `build/app/outputs/bundle/release/app-release-stripped.aab`
+- Verified 9 native `.so` files and no remaining `.debug_*` sections
 - Package: `com.giongbake.app`
 - Minimum SDK: 24
 - Target SDK: 36
